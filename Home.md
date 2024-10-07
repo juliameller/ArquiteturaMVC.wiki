@@ -1,4 +1,6 @@
 # ARQUITETURA MVC
+Autores: Julia Meller Mendes Silva e Ana Beatriz Meller Mendes Silva
+
 **1 INTRODUÇÃO**
 
 A arquitetura MVC (_Model-View-Controller_) é um dos padrões de design mais utilizados no desenvolvimento de software, sendo amplamente adotada em aplicações web e desktop. Ela organiza o sistema em três componentes principais — Modelo, Visão e Controlador — modularizando a apresentação, lógica de negócio e gerenciamento do fluxo da aplicação. Este artigo tem como objetivo explorar o funcionamento do padrão MVC, destacando suas principais vantagens e desvantagens na prática.
